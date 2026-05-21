@@ -1,0 +1,6 @@
+{
+  "name": "Mr. Suresh Chacko's Birthday Screening",
+  "description": "A cinematic, emotional, and highly minimal interactive birthday experience for Mr. Suresh Chacko.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
